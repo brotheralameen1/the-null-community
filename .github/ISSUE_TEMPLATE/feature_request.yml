@@ -1,0 +1,51 @@
+name: Suggest a feature
+description: Propose a public-facing improvement to The Null.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This suggestion will be public. Do not include unreleased lore, flags, personal information, confidential business details or security findings.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of improvement
+      options:
+        - Accessibility or usability
+        - Gameplay experience
+        - Community features
+        - Public website
+        - Onboarding
+        - Public documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What need or problem should this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: How would this benefit participants?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Public reporting checklist
+      options:
+        - label: I checked existing issues and this suggestion contains no sensitive or spoiler material.
+          required: true

@@ -1,0 +1,42 @@
+name: Share community feedback
+description: Share non-sensitive observations or suggestions about the experience.
+title: "[Feedback]: "
+labels:
+  - feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This feedback is public. For account-specific, moderation, payment, or confidential concerns, email info@nullctf.cc instead.
+        Security vulnerabilities and privacy incidents must be reported privately; see SECURITY.md.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Feedback topic
+      options:
+        - First impressions
+        - Onboarding and accessibility
+        - Community experience
+        - Public communications
+        - Public documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: Describe your experience without identifying other participants or exposing gameplay secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What should we improve or keep?
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Public reporting checklist
+      options:
+        - label: I have not included personal data, confidential information, flags, puzzle answers or vulnerability details.
+          required: true

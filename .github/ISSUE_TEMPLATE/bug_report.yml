@@ -1,0 +1,65 @@
+name: Report a functional bug
+description: Report an ordinary platform problem that does not involve security, privacy, or spoilers.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Do not include credentials, personal data, session details, challenge flags, spoilers, sensitive URLs or vulnerability evidence.
+        Report security concerns privately to info@nullctf.cc using the repository's SECURITY.md guidance.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Public website
+        - Registration or onboarding
+        - Player experience
+        - Leaderboard
+        - Community features
+        - Public documentation
+        - Other or unsure
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+      description: Describe the issue without including confidential data or puzzle details.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Use safe, non-sensitive steps. Do not reproduce a suspected vulnerability.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser and device type, if relevant. Do not include identifiers.
+      placeholder: Firefox on a desktop computer
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional information
+      description: Optional redacted evidence only. Do not include sensitive screenshots or logs.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public reporting checklist
+      options:
+        - label: I checked existing issues and removed sensitive information, spoilers and puzzle solutions.
+          required: true
+        - label: This is not a security vulnerability or privacy incident.
+          required: true
